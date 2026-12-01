@@ -18,6 +18,8 @@ The plugin has a TLS cache so that advanced features such as 0-RTT for DoQ can b
 Experimental post-quantum cryptography(PQC) support can be enabled by replacing the underlying DNS library using `replace github.com/miekg/dns => github.com/mr-torgue/dns v1.2.1`. 
 Note, this requires OpenSSL 3.x, oqs-provider, and CGO. Only enable this if you really need PQC support.
 
+To enable this plugin, it is recommended to place `resolver:github.com/mr-torgue/resolver` in `plugin.cfg` (coredns) just above the `file` plugin.
+
 ## Syntax
 The `resolver` block has the following syntax.
 ~~~ txt
