@@ -94,5 +94,5 @@ There are several items that have to be addressed:
 
 ## Also See
 
-See the github repositories for [resolver]([https://coredns.io/manual](https://github.com/mr-torgue/resolver) and [resolver-lib](https://github.com/mr-torgue/resolver-lib) for more information.
+See the github repositories for [resolver](https://github.com/mr-torgue/resolver) and [resolver-lib](https://github.com/mr-torgue/resolver-lib) for more information.
 Visit our [website](hydra-dns.au) for more information on our research and experimentation on DNSSEC and post-quantum cryptography.
