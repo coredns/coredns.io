@@ -26,10 +26,10 @@ resolver {
 	hints [Filename]     (default "named.root")
 	anchor [Filename]    (default "root-anchors.xml")
 	udpsize: [Uint]      (default 1232)
-  dnsport: [Uint]      (default 53)
-  doqport: [Uint]      (default 853)
+  	dnsport: [Uint]      (default 53)
+  	doqport: [Uint]      (default 853)
 	dotport: [Uint]      (default 8853)
-  clientType [String]  (default "udp")
+  	clientType [String]  (default "udp")
 	nofallback          
 	nodnssec            
 	notlsverify          
